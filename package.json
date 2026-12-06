@@ -1,0 +1,14 @@
+{
+  "name": "xerife-deck-linux",
+  "productName": "Xerife Deck",
+  "version": "1.11.5-linux.0",
+  "description": "Port Linux (Mint) do Xerife Deck: Android como Stream Deck via USB/adb.",
+  "main": "main.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "start:dev": "node scripts/start.js --no-sandbox"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
